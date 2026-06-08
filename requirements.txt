@@ -6,3 +6,4 @@ chromadb
 tavily-python
 python-dotenv
 beautifulsoup4
+streamlit
